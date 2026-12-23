@@ -1,0 +1,60 @@
+{
+  "schema_version": "4.0",
+  "slug": "returnprofit-10s",
+  "name": "ReturnProfit 10s",
+  "platform": "shopee",
+  "niche": "Shopee Open Platform • Automated Return Cost Optimizer",
+  "pitch_summary": "Cut return losses by 30% instantly—see net profit impact in 10 seconds and get tailored refund strategies.",
+  "price_display": "R$ 39,90/mês",
+  "actions": [
+    "calculate_return_profit",
+    "recommend_refund_policy",
+    "sync_return_data"
+  ],
+  "sample_payload": {
+    "return_rate_percent": 12,
+    "average_order_value": 120.0,
+    "refund_shipping_cost": 5.0,
+    "seller_commission_percent": 14,
+    "kit_stock_deduction": 2,
+    "ads_spend_per_order": 8.0,
+    "return_policy_flexibility": true
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/returnprofit-10s/checkout.php?plan=Pro&amount=97.0&currency=brl",
+  "value_hook": "Instant Return Profit Calculator—Know Your Refund Impact in 10 Seconds!",
+  "aha_metric_label": "Net Profit After Return",
+  "free_tier_limit": "5 simulations per day",
+  "paywall_trigger": "After 5 simulations, upgrade to unlock unlimited simulations and advanced insights",
+  "pricing_anchor_roi": "For R$ 39,90/month, save up to R$ 200/month in return losses—ROI 500%",
+  "faq_items": [
+    {
+      "question": "Como o ReturnProfit 10s calcula a perda de lucro com devoluções?",
+      "answer": "Ele usa a taxa de devolução, valor médio do pedido, custo de envio de devolução, comissão Shopee, dedução de estoque de kit e gasto com anúncios para estimar o lucro líquido após devolução."
+    },
+    {
+      "question": "Preciso de integração com a API do Shopee para usar o app?",
+      "answer": "Não! O app funciona com dados inseridos manualmente, permitindo uma simulação instantânea sem necessidade de OAuth ou chaves de API."
+    },
+    {
+      "question": "O que acontece depois de ultrapassar o limite gratuito?",
+      "answer": "Você será convidado a atualizar para a versão paga, que oferece simulações ilimitadas e recomendações avançadas de política de devolução."
+    }
+  ],
+  "seo_keywords": [
+    "calcular custo de devolução Shopee",
+    "retorno de lucro devoluções Shopee",
+    "simulador de perda de retorno Shopee",
+    "como reduzir custos de devolução Shopee",
+    "análise de margem devolução Shopee"
+  ],
+  "whatsapp_share_text": "🚀 Descubra em 10 segundos quanto você perde com devoluções no Shopee! Teste agora e compartilhe com seus colegas vendedores.",
+  "critic_score": 84,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 19,
+    "organic_seo_whatsapp_viral": 15,
+    "daily_weekly_retention": 12,
+    "low_marketplace_gatekeeping": 20
+  }
+}
